@@ -18,8 +18,10 @@ document.getElementById('year').textContent = new Date().getFullYear();
 /* Ocultar la foto si no existe foto.jpg */
 const photo = document.querySelector('.photo');
 const hidePhoto = () => photo.remove();
-if (photo.complete && !photo.naturalWidth) hidePhoto();
-else photo.addEventListener('error', hidePhoto);
+if (photo) {
+  if (photo.complete && !photo.naturalWidth) hidePhoto();
+  else photo.addEventListener('error', hidePhoto);
+}
 
 /* Filtro de proyectos por categoría */
 const filters = document.querySelectorAll('[data-filter]');
