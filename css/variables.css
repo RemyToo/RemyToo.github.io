@@ -1,0 +1,41 @@
+/* ===== 1. Variables ===== */
+:root {
+  color-scheme: light;
+  --color-bg: #f3f7f6;
+  --color-surface: #ffffff;
+  --color-text: #0f2624;
+  --color-muted: #4d6460;
+  --color-primary: #0e6b52;
+  --color-on-primary: #ffffff;
+  --color-accent: #c0752a;
+  --color-border: #d3e0dc;
+  --color-dark: #0b211d;
+  --color-on-dark: #e6f0ed;
+
+  --font-title: "Archivo", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+
+  --space-s: 0.75rem;
+  --space-m: 1.5rem;
+  --space-l: 3rem;
+  --space-xl: 5.5rem;
+
+  --radius: 16px;
+  --width: 1080px;
+  --ease: 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-bg: #0c1715;
+    --color-surface: #132522;
+    --color-text: #e6f0ed;
+    --color-muted: #9db3ae;
+    --color-primary: #4cc3a0;
+    --color-on-primary: #062019;
+    --color-accent: #e8a358;
+    --color-border: #274440;
+    --color-dark: #071210;
+  }
+}
